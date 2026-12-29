@@ -1153,7 +1153,7 @@
     .chapter-bar { grid-template-columns: 1fr; gap: 14px; margin-bottom: 28px; padding-bottom: 24px; }
     .chapter-num { font-size: 2.75rem; }
     .hero { min-height: 100svh; min-height: 100dvh; padding: calc(var(--header-h) + 28px) 0 28px; }
-    .hero-center { padding: 28px 0 32px; }
+    .hero-center { padding-top: 28px; padding-bottom: 32px; }
     .hero-bottom { grid-template-columns: 1fr; gap: 18px; padding-top: 20px; }
     .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .h-stat { padding: 0 12px 0 0; margin-right: 0; }
@@ -1194,8 +1194,8 @@
     }
     .hero h1 { font-size: clamp(2.65rem, 11.5vw, 3.6rem); line-height: 0.92; }
     .hero-manifesto { font-size: 0.82rem; line-height: 1.75; }
-    .hero-ctas { flex-direction: column; align-items: stretch; margin-top: 26px; }
-    .hero-ctas .btn { width: 100%; }
+    .hero-ctas { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+    .hero-ctas .btn { width: auto; padding: 13px 20px; }
     .marquee { padding: 12px 0; }
     .marquee-group span { font-size: 1.05rem; }
     .about-photos { grid-template-columns: 1fr 1fr; gap: 12px; }
